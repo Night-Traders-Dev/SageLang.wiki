@@ -1,5 +1,3 @@
-# Installation
-
 >This guide explains how to install the SageLang compiler, runtime, and development tools.
 >
 >Whether you're building SageLang from source, cross-compiling for embedded systems, or contributing to the compiler itself, this page provides the recommended installation workflow.
